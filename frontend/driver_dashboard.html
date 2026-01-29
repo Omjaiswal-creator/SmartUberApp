@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <title>UberX Driver Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places"></script>
+  </head>
+  <body>
+    <div class="header">
+      <img src="logo.png" alt="UberX Logo" class="logo" />
+      <h1>Driver Dashboard</h1>
+    </div>
+    <div>
+      <input type="text" id="driverName" placeholder="Enter Driver Name" />
+      <button onclick="loginDriver()">Login</button>
+    </div>
+    <div id="ridesSection" style="display: none">
+      <h2>Active Rides</h2>
+      <table border="1" id="ridesTable"></table>
+      <div id="map" style="height: 400px; width: 80%; margin: auto"></div>
+    </div>
+  </body>
+</html>
